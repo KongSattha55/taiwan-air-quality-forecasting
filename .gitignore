@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# Cache
+.cache/
+.Rhistory
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+venv/
+.env
+
+# Large datasets
+Dataset/
+
+# Models
+models/
+
+# Results
+results/
+
+# Large binary/data files
+*.csv
+*.parquet
+*.dat
+*.npy
+*.npz
+*.pkl
+*.pt
+*.pth
+*.xml
