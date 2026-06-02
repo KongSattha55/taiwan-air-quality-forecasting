@@ -36,3 +36,4 @@ results/
 *.pt
 *.pth
 *.xml
+doc.md
